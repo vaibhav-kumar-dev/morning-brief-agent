@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bright Side Electric//Demo//EN
+BEGIN:VEVENT
+UID:e1
+DTSTART:{{today}}T083000
+DTEND:{{today}}T093000
+SUMMARY:New panel\, Karin Lindqvist
+LOCATION:Birch Road 14
+END:VEVENT
+BEGIN:VEVENT
+UID:e2
+DTSTART:{{today}}T100000
+DTEND:{{today}}T113000
+SUMMARY:City inspection\, school gym
+LOCATION:Harbour Street 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e3
+DTSTART:{{today}}T110000
+DTEND:{{today}}T120000
+SUMMARY:Call with Marten Insurance
+LOCATION:Phone
+END:VEVENT
+BEGIN:VEVENT
+UID:e4
+DTSTART:{{today}}T140000
+DTEND:{{today}}T150000
+SUMMARY:Quote for the café\, Paolo Ricci
+LOCATION:Market Square 9
+END:VEVENT
+BEGIN:VEVENT
+UID:e5
+DTSTART:{{today}}T151500
+DTEND:{{today}}T154500
+SUMMARY:Pick up Tomi from school
+LOCATION:Linden School
+END:VEVENT
+BEGIN:VEVENT
+UID:e6
+DTSTART:{{tomorrow}}T073000
+DTEND:{{tomorrow}}T074500
+SUMMARY:Van to the garage
+LOCATION:Garage Pohl
+END:VEVENT
+BEGIN:VEVENT
+UID:e7
+DTSTART:{{tomorrow}}T090000
+DTEND:{{tomorrow}}T160000
+SUMMARY:Kitchen wiring\, Harrow family
+LOCATION:Mill Lane 3
+END:VEVENT
+END:VCALENDAR

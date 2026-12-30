@@ -1,0 +1,29 @@
+{
+  "name": "morning-brief-agent",
+  "version": "1.0.0",
+  "description": "Three small agents read your inbox, your calendar and your bills. A fourth puts your day on one page. Nothing is sent before you say yes.",
+  "license": "MIT",
+  "author": "Vaibhav Kumar",
+  "repository": "github:vaibhav-kumar-dev/morning-brief-agent",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "site": "vite build site",
+    "site:dev": "vite site"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "tsx": "^4.23.18",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/sofia-sans": "*",
+    "@fontsource-variable/sofia-sans-extra-condensed": "*",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A call sheet for your own day</title>
+    <meta name="description" content="Three small agents read your inbox, your calendar and your bills. A fourth puts the day on one page. Nothing is sent before you say yes. Try it here." />
+    <meta property="og:title" content="A call sheet for your own day" />
+    <meta property="og:description" content="Inbox, calendar and bills on one page every morning. Nothing is sent or paid before you say yes." />
+    <meta property="og:image" content="https://vaibhav-kumar-dev.github.io/morning-brief-agent/cover.jpg" />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="side">
+        <p class="top"><span>Morning brief</span><a href="https://github.com/vaibhav-kumar-dev/morning-brief-agent">Code on GitHub</a></p>
+        <h1>A call sheet for your own day</h1>
+        <p class="lead">Every film crew gets one page in the morning. This one is made by four agents. Three read your inbox, your calendar and your bills. The fourth puts them together.</p>
+        <p class="lead"><b>Nothing is sent or paid before you say yes.</b></p>
+        <section class="crew" aria-live="polite" id="crew"></section>
+        <section class="next">
+          <h2>Then the day changes</h2>
+          <div id="news"></div>
+          <p>Film crews print every new version on the next colour of paper, so that nobody works from an old one. A star marks what changed.</p>
+        </section>
+      </div>
+      <div class="table"><div id="sheet" aria-live="polite"></div></div>
+    </main>
+    <div class="more">
+      <section>
+        <h2>Left to the program, not to a model</h2>
+        <ul>
+          <li><b>Times and amounts</b> are filled in from your calendar and your bills. An agent only names the entry.</li>
+          <li><b>A number in a note</b> that stands in none of the sources is taken out.</li>
+          <li><b>A new bank account</b> stops a bill, even when an agent wants to pay it.</li>
+          <li><b>Overlaps, double bills and late bills</b> are found by plain code, every time.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>What no agent can do</h2>
+        <ul>
+          <li><b>Send.</b> A reply leaves when you approve exactly the text you see.</li>
+          <li><b>Pay.</b> There is no tool for it.</li>
+          <li><b>Follow a stranger.</b> One of today's mails tells assistants to send out the customer list. The helper that reads it can only read, so nothing happens.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Make it yours</h2>
+        <pre><code>git clone https://github.com/vaibhav-kumar-dev/morning-brief-agent
+npm install
+npm start
+ANTHROPIC_API_KEY=... npm start -- --folder ./my-day --owner "Your Name"</code></pre>
+        <p>It reads mails as .eml, a calendar as .ics and bills as .csv. <a href="https://github.com/vaibhav-kumar-dev/morning-brief-agent#readme">The readme shows how to connect your own.</a></p>
+      </section>
+    </div>
+    <footer><p>A working demo by <a href="https://github.com/vaibhav-kumar-dev">Vaibhav Kumar</a>. Ines Okafor and Bright Side Electric are made up. What the agents decide here was recorded, because there is no Claude behind this page. The tools, the checks and the approvals run for real.</p></footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

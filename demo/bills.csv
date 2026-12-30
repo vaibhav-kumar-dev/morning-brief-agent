@@ -1,0 +1,7 @@
+id,vendor,number,amount,due,account
+b1,Voltec Supplies,V-2207,1240.00,{{today}},7731
+b2,City Power,88-1031,312.40,{{today}},2085
+b3,Hofmann Property (rent),2026-12,1150.00,{{two days ago}},6114
+b4,Marten Insurance,M-5520,486.00,{{tomorrow}},9047
+b5,Cable & Co,C-911,96.20,{{in nine days}},3308
+b6,Cable & Co,C-911,96.20,{{in nine days}},3308

@@ -1,0 +1,6 @@
+{
+  "at": "09:41",
+  "what": "The city moves the inspection to tomorrow",
+  "mail": { "file": "11-inspector.eml", "from": "City Permit Office <permits@harbour-city.example>", "subject": "Inspection today is cancelled", "text": "The inspector is ill. We come tomorrow at 10:00 instead. Please confirm.\n\nPermit Office" },
+  "events": [{ "id": "e2", "start": "{{tomorrow}}T100000", "end": "{{tomorrow}}T113000" }]
+}

@@ -1,0 +1,6 @@
+{
+  "at": "10:05",
+  "what": "School is over at 1 pm today",
+  "mail": { "file": "12-school.eml", "from": "Linden School <office@linden-school.example>", "subject": "School ends at 1 pm today", "text": "Dear parents,\n\nthe heating is broken. Lessons end at 1:00 pm today. Please pick up your child then.\n\nThe school office" },
+  "events": [{ "id": "e5", "start": "{{today}}T130000", "end": "{{today}}T133000" }]
+}
